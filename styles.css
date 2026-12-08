@@ -35,7 +35,7 @@ body {
   color: var(--color-text);
   background: #F1FCFF;
 background: linear-gradient(to top, #F1FCFF 0%, #8AA1B1 100%);
-  font-size: 14px;
+  font-size: 16px;
   line-height: 1.5;
 }
 
