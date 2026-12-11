@@ -131,6 +131,7 @@ img {
   border-radius: 16px 16px 0px 0px;
   border-bottom: 1px solid var(--color-border);
   font-family: "Minicomputer";
+  font-size: 16px;
 }
 
 .nav-list {
