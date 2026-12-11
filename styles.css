@@ -29,9 +29,14 @@
   src:url("assets/fonts/nimbus-sans-l/NimbusSanL-Bold.ttf")
 }
 
+@font-face {
+  font-family:"Garet";
+  src:url("assets/fonts/garet.book.ttf")
+}
+
 body {
   margin: 0;
-  font-family: "Arial";
+  font-family: "Garet";
   color: var(--color-text);
   background: #F1FCFF;
 background: linear-gradient(to top, #F1FCFF 0%, #8AA1B1 100%);
